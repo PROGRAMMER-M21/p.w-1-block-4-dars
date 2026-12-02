@@ -1,0 +1,92 @@
+1. 1 dan 100 gacha bo'lgan sonlar ichidan 3 ga bo'linadigan sonlarni ro'yxatga yig'ing.
+
+for i in range(1,100,3): 1-usul
+    print(i)
+
+
+n=[i for i in range(100)if i%3==0 ] 2-usul
+print(n)
+
+
+2. 0 dan 50 gacha bo'lgan sonlarning kvadratlarini (i ** 2) yangi ro'yxatga joylang va
+ekranga chiqaring
+
+n=[]
+for i in range(0,50):
+    n.append(i**2)
+    print(n)
+3. Quyidagi roʻyxatdan faqat str turidagi elementlarni yangi roʻyxatga ajrating: data =
+[12, "Python", 5.6, "Java", True, 25, "C++", 7.8]
+
+
+data = [12, "Python", 5.6, "Java", True, 25, "C++", 7.8]
+
+int_r=[i for i in data if type(i)==int]
+float_s=[i for i in data if type(i)==float]
+str_c=[i for i in data if type(i)==str]
+
+print(int_r)
+print(float_s)
+print(str_c)   
+
+ 
+4. 1 dan 30 gacha bo'lgan sonlardan juftlarini 'juft', toqlarini 'toq' ro'yxatlariga ajrating va
+ikkalasini chiqaring.
+
+1-usul
+
+toq=[]
+juft=[]
+
+for i in range(0,31,2):
+    juft.append(i)
+print(juft)
+
+for i in range(1, 31,2):
+    toq.append(i)
+print(toq)
+
+2-usul
+
+juft = [i for i in range(31) if i % 2== 0]
+toq = [i for i in range(31) if i % 2== 1]
+
+print(juft)
+print(toq)
+
+5. nums = [15, 8, 23, 41, 7, 56, 18] ro'yxatining yig'indisi, eng katta va eng kichik
+qiymatini toping.
+
+s=[15, 8, 23, 41, 7, 56, 18]
+
+print(sum(s))
+print(min(s))
+print((max(s)))
+
+6. 0 dan 30 gacha bo'lgan sonlarni chiqaring. 17 topilganda 'Topildi!' deb chiqarib, break
+yordamida siklni to'xtating.
+
+for i in range(31):
+    if i == 17:
+        print("topldi {17}")
+        break
+
+7. 0 dan 20 gacha bo'lgan sonlarni chiqaring, ammo 8 sonini continue yordamida o'tkazib
+yuboring.
+
+
+for i in range(21):
+    print(i)
+    if i == 8:
+        continue
+8. List Comprehension yordamida 1 dan 100 gacha bo'lgan sonlardan faqat 5 ga
+bo'linadigan sonlarni yangi ro'yxatga joylang.
+
+w=[i for i in range(0,101,5)]
+print(w)
+
+9. numbers = [-5, 10, -3, 8, 0, 15, -9, 20] ro'yxatidan faqat musbat sonlarni yangi royhatga yig'ing
+
+for i in numbers:
+    if i > 0:
+        print(i)
